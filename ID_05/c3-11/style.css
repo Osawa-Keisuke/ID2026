@@ -1,0 +1,15 @@
+div{
+    background-color: #c6e7ce;
+    width: 500px;
+
+    height: 300px;
+
+    margin: 20px;
+    padding: 30px;
+}
+
+h2{
+    border-left: 10px solid #64ce7b;
+    border-right: 10px solid #3065b4;
+    padding-left: 10px;
+}

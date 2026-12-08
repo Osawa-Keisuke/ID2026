@@ -1,0 +1,35 @@
+h1{
+    border-left: 10px solid gray;
+    border-bottom: 1px solid gray;
+    padding-left: 10px;
+    color: #333
+}
+p{
+    width: 30%;
+    border: 1px dashed black;
+    padding: 5px;
+}
+
+.boy{
+    color: blue;
+    
+}
+
+.girl{
+    color: red;
+    margin-left: 70%
+}
+html{
+    scroll-behavior: smooth;
+}
+
+a{
+    color: white;
+    background-color: black;
+    padding: 10px;
+    text-decoration: none; 
+}
+
+body{
+    box-sizing: border-box;
+}

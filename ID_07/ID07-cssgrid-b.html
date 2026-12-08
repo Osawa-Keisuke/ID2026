@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>CSS Grid Layout</title>
+        <style>
+            .container {
+                display: grid;
+                grid-template-rows: 100px 50px;
+                grid-template-columns: 150px 1fr;
+                grid-template-areas:
+                    "itemA itemB"
+                    "itemA itemC";
+
+
+            }
+            .item{color:white;}
+            .itemA{
+                background-color: red;
+                grid-area: itemA;
+            }
+            .itemB{
+                background-color: green;
+                grid-area: itemB;
+            }
+            .itemC{
+                background-color: blue;
+                grid-area: itemC;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="item itemA">A</div>
+            <div class="item itemB">B</div>
+            <div class="item itemC">C</div>
+        </div>
+    </body>
+</html>

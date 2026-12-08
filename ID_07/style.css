@@ -1,0 +1,42 @@
+ .container {
+	display: grid;
+	margin: 0;
+	min-height: 100vh;
+	grid-template-rows: 100px 100px 1fr 100px;
+	grid-template-columns: 100px 1fr 100px;
+	grid-template-areas:
+		"title  title  title "
+		"nav    main   ad    "
+		"nav    main   side  "
+		"footer footer footer";
+}
+.container > * {
+	margin: 3px;
+	padding: 10px;
+}
+.container > .item-header {
+	grid-area: title;
+	background: #faa;
+	border-radius: 10px 10px 0 0;
+}
+.container > .item-main {
+	grid-area: main;
+	background: #afa;
+}
+.container > .item-nav {
+	grid-area: nav;
+	background: #aaf;
+}
+.container > .item-side {
+	grid-area: side;
+	background: #faf;
+}
+.container > .item-footer {
+	grid-area: footer;
+	background: #aaa;
+	border-radius: 0 0 10px 10px;
+}
+.container > .item-ad {
+	grid-area: ad;
+	background: #888;
+}
